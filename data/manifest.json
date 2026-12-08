@@ -1,6 +1,17 @@
 {
-  "generated_at": "2026-12-07T08:48:40.249677+00:00",
+  "generated_at": "2026-12-08T11:09:57.705355+00:00",
   "reports": [
+    {
+      "report_type": "daily",
+      "report_id": "daily-2026-12-08",
+      "title": "政策法规日报 · 2026-12-08",
+      "period_start": "2026-12-07T19:09:33.780799+08:00",
+      "period_end": "2026-12-08T19:09:33.780799+08:00",
+      "generated_at": "2026-12-08T19:09:57.701508+08:00",
+      "summary": "暂无重要更新。",
+      "empty": true,
+      "articles": []
+    },
     {
       "report_type": "daily",
       "report_id": "daily-2026-12-07",
