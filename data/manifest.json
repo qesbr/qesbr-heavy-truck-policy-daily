@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T07:06:39.575837+00:00",
+  "generated_at": "2027-01-01T07:24:48.164288+00:00",
   "reports": [
     {
       "report_type": "daily",
@@ -4695,6 +4695,17 @@
       "period_start": "2026-07-15T20:26:24.806155+08:00",
       "period_end": "2026-07-22T20:26:24.806155+08:00",
       "generated_at": "2026-07-22T20:26:24.806155+08:00",
+      "summary": "暂无重要更新。",
+      "empty": true,
+      "articles": []
+    },
+    {
+      "report_type": "monthly",
+      "report_id": "monthly-2026-12-31",
+      "title": "政策法规月报 · 2026-12-31",
+      "period_start": "2026-12-01T00:00:00+08:00",
+      "period_end": "2026-12-31T23:59:59+08:00",
+      "generated_at": "2027-01-01T15:24:48.154703+08:00",
       "summary": "暂无重要更新。",
       "empty": true,
       "articles": []
